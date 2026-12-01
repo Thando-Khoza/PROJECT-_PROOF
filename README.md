@@ -40,8 +40,42 @@ The platform automates financial reconciliation, detects irregularities, generat
 | Automated Tests Passed | 14 |
 | Pipeline Steps Completed | 20/20 |
 
-The detection components achieved 100% precision, recall, and F1-score against the relevant controlled synthetic test cases. These results reflect performance on the generated test data, not guaranteed real-world accuracy.
+The detection components achieved 100% precision, recall, and F1-score against the relevant controlled synthetic test cases. These results reflect performance on generated test data, not guaranteed real-world accuracy.
 
+## Dashboard Preview
+
+### Screenshot 1
+![Screenshot 1](screenshots/Screenshot%202026-11-26%20151350.png)
+
+### Screenshot 2
+![Screenshot 2](screenshots/Screenshot%202026-11-26%20151406.png)
+
+### Screenshot 3
+![Screenshot 3](screenshots/Screenshot%202026-11-26%20151532.png)
+
+### Screenshot 4
+![Screenshot 4](screenshots/Screenshot%202026-11-26%20151548.png)
+
+### Screenshot 5
+![Screenshot 5](screenshots/Screenshot%202026-11-26%20151602.png)
+
+### Screenshot 6
+![Screenshot 6](screenshots/Screenshot%202026-11-26%20151731.png)
+
+### Screenshot 7
+![Screenshot 7](screenshots/Screenshot%202026-11-26%20151759.png)
+
+### Screenshot 8
+![Screenshot 8](screenshots/Screenshot%202026-11-26%20151812.png)
+
+### Screenshot 9
+![Screenshot 9](screenshots/Screenshot%202026-11-26%20151924.png)
+
+### Screenshot 10
+![Screenshot 10](screenshots/Screenshot%202026-11-26%20151941.png)
+
+### Screenshot 11
+![Screenshot 11](screenshots/Screenshot%202026-11-26%20151952.png)
 
 ## Getting Started
 
