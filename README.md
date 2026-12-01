@@ -1,4 +1,4 @@
-﻿# PROJECT PROOF
+# PROJECT PROOF
 ### Supplier Financial Verification & Investigation Platform
 
 PROJECT PROOF is a Python-based financial analysis platform designed to identify discrepancies, unusual transaction patterns, and potential risks across supplier purchase orders, invoices, and payment records.
@@ -42,25 +42,6 @@ The platform automates financial reconciliation, detects irregularities, generat
 
 The detection components achieved 100% precision, recall, and F1-score against the relevant controlled synthetic test cases. These results reflect performance on the generated test data, not guaranteed real-world accuracy.
 
-## Dashboard Preview
-
-### Executive Overview
-![Executive Overview](screenshots/01_executive_overview.png)
-
-### Financial Analysis
-![Financial Analysis](screenshots/02_financial_analysis.png)
-
-### Investigation Register
-![Investigation Register](screenshots/03_investigation_register.png)
-
-### Individual Case Review
-![Individual Case Review](screenshots/04_individual_case_review.png)
-
-### Data Quality
-![Data Quality](screenshots/05_data_quality.png)
-
-### Data Exports
-![Data Exports](screenshots/06_data_exports.png)
 
 ## Getting Started
 
